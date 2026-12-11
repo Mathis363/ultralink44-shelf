@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "y-mxiaaxhd-a04353",
+    "category": "mods",
+    "name": "test",
+    "author": "ultralink44",
+    "authorId": "1363298175024234667",
+    "authorAvatar": null,
+    "game": "test",
+    "version": "2",
+    "summary": "test",
+    "description": "test",
+    "tags": [
+      "test"
+    ],
+    "install": [
+      "test"
+    ],
+    "screenshots": [],
+    "emoji": "",
+    "file": {
+      "name": "pythonw.exe",
+      "size": 104672,
+      "url": "https://github.com/Mathis363/ultralink44-shelf/releases/download/shelf/y-mxiaaxhd-a04353-pythonw.exe",
+      "assetId": 863104692
+    },
+    "downloads": 0,
+    "guestKey": null,
+    "tokenHash": "83ca59e69c9f9f1028d8eeb46973447d434baceafaa301ca416cd718b580791b",
+    "createdAt": "2026-12-11T01:05:27.216Z",
+    "updatedAt": "2026-12-11T01:05:27.216Z"
+  }
+]
