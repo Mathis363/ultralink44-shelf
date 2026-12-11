@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "y-mxi94kmq-076826",
+    "category": "mods",
+    "name": "Owner key test",
+    "author": "ultralink44",
+    "authorId": "1363298175024234667",
+    "authorAvatar": null,
+    "game": "Test",
+    "version": "1.0",
+    "summary": "owner upload",
+    "description": "",
+    "tags": [],
+    "install": [],
+    "screenshots": [],
+    "emoji": "",
+    "file": {
+      "name": "owner.bin",
+      "size": 1234,
+      "url": "https://github.com/Mathis363/ultralink44-shelf/releases/download/shelf/y-mxi94kmq-076826-owner.bin",
+      "assetId": 863007305
+    },
+    "downloads": 0,
+    "guestKey": null,
+    "tokenHash": "4bc54b1666779578db72253b6b4c078cbdb48b68369a19d5ab3a3752d122f32f",
+    "createdAt": "2026-12-11T00:32:29.174Z",
+    "updatedAt": "2026-12-11T00:32:29.174Z"
+  }
+]
