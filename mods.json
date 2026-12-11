@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "y-mxi9454l-bd8c73",
+    "category": "yours",
+    "name": "Shelf test upload",
+    "author": "Guest",
+    "authorId": null,
+    "authorAvatar": null,
+    "game": "Test",
+    "version": "1.0",
+    "summary": "Temporary test upload",
+    "description": "",
+    "tags": [],
+    "install": [],
+    "screenshots": [],
+    "emoji": "",
+    "file": {
+      "name": "test.bin",
+      "size": 1048909,
+      "url": "https://github.com/Mathis363/ultralink44-shelf/releases/download/shelf/y-mxi9454l-bd8c73-test.bin",
+      "assetId": 863006340
+    },
+    "downloads": 0,
+    "guestKey": "221cc9700f6c8ac5c683df67ebdb8c16daa74fe8eaf5ee19866d41cc58acae7b",
+    "tokenHash": "cd2601a88891fb263479f5f74768c10ad7ed045638c6146bc88f2e4cc16b74a3",
+    "createdAt": "2026-12-11T00:32:09.664Z",
+    "updatedAt": "2026-12-11T00:32:09.664Z"
+  }
+]
