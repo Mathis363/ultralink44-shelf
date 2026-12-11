@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "y-mxi90esa-211802",
+    "category": "mods",
+    "name": "Owner Mod Check",
+    "author": "ultralink44",
+    "authorId": "1363298175024234667",
+    "authorAvatar": null,
+    "game": "Test Game",
+    "version": "2.0.0",
+    "summary": "Owner key upload to the curated Mods shelf.",
+    "description": "",
+    "tags": [],
+    "install": [],
+    "screenshots": [],
+    "emoji": "",
+    "file": {
+      "name": "owner-check.zip",
+      "size": 20480,
+      "url": "https://github.com/Mathis363/ultralink44-shelf/releases/download/shelf/y-mxi90esa-211802-owner-check.zip",
+      "assetId": 862997371
+    },
+    "downloads": 0,
+    "guestKey": null,
+    "tokenHash": "d0a43d7393d3606c8697016df088f426df71f1b8b6ea05afa132cb5fb63cf505",
+    "createdAt": "2026-12-11T00:29:15.354Z",
+    "updatedAt": "2026-12-11T00:29:15.354Z"
+  }
+]
