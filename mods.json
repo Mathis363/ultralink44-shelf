@@ -1,5 +1,33 @@
 [
   {
+    "id": "y-mxmpmyte-3dbd01",
+    "category": "mods",
+    "name": "Upload regression test",
+    "author": "ultralink44",
+    "authorId": "1363298175024234667",
+    "authorAvatar": null,
+    "game": "Test",
+    "version": "0.1",
+    "summary": "Temporary upcoming release.",
+    "description": "",
+    "tags": [],
+    "install": [],
+    "screenshots": [],
+    "emoji": "",
+    "upcoming": false,
+    "file": {
+      "name": "upcoming-test.txt",
+      "size": 24,
+      "url": "https://github.com/Mathis363/ultralink44-shelf/releases/download/shelf/y-mxmpmyte-3dbd01-upcoming-test.txt",
+      "assetId": 877614528
+    },
+    "downloads": 0,
+    "guestKey": null,
+    "tokenHash": "7e28b05c177e18b1a5a74fe1128f308752d2a1d2fb0e118ba2dbfddcc826f483",
+    "createdAt": "2026-12-14T03:25:45.913Z",
+    "updatedAt": "2026-12-14T03:25:45.913Z"
+  },
+  {
     "id": "y-mxiapgy3-1e1e43",
     "category": "tools",
     "name": "Questbox",
