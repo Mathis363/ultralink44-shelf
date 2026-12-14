@@ -1,28 +1,5 @@
 [
   {
-    "id": "y-mxmpmx0o-df7814",
-    "category": "mods",
-    "name": "Upcoming test",
-    "author": "ultralink44",
-    "authorId": "1363298175024234667",
-    "authorAvatar": null,
-    "game": "Test",
-    "version": "0.1",
-    "summary": "Temporary upcoming release.",
-    "description": "",
-    "tags": [],
-    "install": [],
-    "screenshots": [],
-    "emoji": "",
-    "upcoming": true,
-    "file": null,
-    "downloads": 0,
-    "guestKey": null,
-    "tokenHash": "8ecd9c058e20c1a2fff5f2622cecd73395f42cb122fd41a503a50397a664fc25",
-    "createdAt": "2026-12-14T03:25:42.710Z",
-    "updatedAt": "2026-12-14T03:25:42.710Z"
-  },
-  {
     "id": "y-mxiapgy3-1e1e43",
     "category": "tools",
     "name": "Questbox",
